@@ -1,0 +1,8 @@
+* text=auto
+*.ps1 text eol=crlf
+*.esp binary
+*.wav binary
+# Kept byte for byte: the vendored SDK, the game profile, the phoneme timing fixture.
+third_party/ulana_sdk/** -text
+profile/oblivion/** -text
+*.ulana.ls -text

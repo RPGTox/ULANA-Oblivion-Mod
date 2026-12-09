@@ -1,0 +1,9 @@
+# build output
+/build/
+/dist/
+*.user
+.vs/
+__pycache__/
+
+# this machine's paths for tools/build.ps1
+/tools/build.local.ps1
